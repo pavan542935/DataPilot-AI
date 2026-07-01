@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# Environment / Secrets
+.env
+
+# Data artifacts
+data/
+uploads/
+outputs/
+*.csv
+*.sqlite
+progress/
+
+# Large/generated files
+project_codebase_dump.md
+
+# Node
+node_modules/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Gemini agent
+.gemini/
