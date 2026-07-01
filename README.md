@@ -237,13 +237,6 @@ aura-agentic-preprocessor/
 | pip | Latest |
 | Groq API Key | [Get one here →](https://console.groq.com/) |
 
-### 1️⃣ Clone the Repository
-
-```bash
-git clone https://github.com/HXRIkumar/aura-agentic-preprocessor.git
-cd aura-agentic-preprocessor
-```
-
 ### 2️⃣ Backend Setup
 
 ```bash
