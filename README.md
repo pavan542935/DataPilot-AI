@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0C447C,100:185FA5&height=240&section=header&text=AURA%202.0&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=Autonomous%20Reasoning%20Agent%20%7C%20Privacy-First%20ML%20Preprocessing&descAlignY=56&descSize=18&descColor=B5D4F4" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0C447C,100:185FA5&height=240&section=header&text=DataPilot-AI&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=Agentic%20ML%20Data%20Cleaning%20%26%20Training%20System&descAlignY=56&descSize=18&descColor=B5D4F4" width="100%"/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=185FA5&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=100&lines=Zero-Trust+Privacy+Firewall+—+No+Raw+Data+Exposure;LangGraph+Agentic+Controller+—+Observe+%E2%86%92+Reason+%E2%86%92+Act;88.3%25+Mean+Accuracy+Across+7+Benchmark+Datasets;Metadata-Only+LLM+Reasoning+—+Privacy+by+Design)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=185FA5&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=100&lines=LangGraph+Agentic+Controller+—+Observe+%E2%86%92+Reason+%E2%86%92+Act;Autonomous+Data+Cleaning+%26+Model+Training+Pipeline;88.3%25+Mean+Accuracy+Across+7+Benchmark+Datasets;Metadata-Only+LLM+Reasoning+—+Privacy+by+Design)](https://git.io/typing-svg)
 
 <br/>
 
@@ -27,19 +27,19 @@
 
 <br/>
 
-## ⚡ What is AURA?
+## ⚡ What is DataPilot-AI?
 
-**AURA** (**A**utonomous **U**nified **R**easoning **A**gent) is a privacy-preserving, LLM-powered preprocessing system that transforms raw datasets into ML-ready formats — **without ever exposing raw data to the AI.**
+**DataPilot-AI** is an agentic, LLM-powered system that automates the two most time-consuming parts of any ML workflow: **cleaning raw datasets** and **training/evaluating models on them** — with no manual pipeline configuration.
 
-Unlike traditional static pipelines, AURA employs an **agentic architecture**: an autonomous LangGraph controller reasons over dataset *metadata only* to dynamically select, sequence, and execute preprocessing steps — imputation, encoding, scaling, and feature engineering.
+Unlike traditional static pipelines, DataPilot-AI employs an **agentic architecture**: an autonomous LangGraph controller reasons over dataset metadata to dynamically select, sequence, and execute cleaning and training steps — imputation, encoding, scaling, feature engineering, and model evaluation.
 
 <br/>
 
 <div align="center">
 
-| 🔒 **Zero-Trust Privacy** | 🧠 **Autonomous Agent** | ⚡ **Full-Stack App** |
+| 🧹 **Autonomous Data Cleaning** | 🧠 **Agentic Controller** | 📈 **Automated Training** |
 |:---:|:---:|:---:|
-| LLM never sees raw data rows. Only sanitized statistical metadata passes through the privacy firewall. | LangGraph Observe→Reason→Act loop with tool-calling. No manual pipeline config. | FastAPI REST backend + React dashboard for interactive preprocessing & monitoring. |
+| Detects missing values, inconsistent types, and messy columns, then fixes them automatically. | LangGraph Observe→Reason→Act loop with tool-calling. No manual pipeline config. | Trains and evaluates models end-to-end, reporting accuracy without manual tuning. |
 
 </div>
 
@@ -72,13 +72,13 @@ flowchart TB
         Observe --> Reason --> Act --> Observe
     end
 
-    subgraph PRIVACY["🔒 Privacy Firewall"]
+    subgraph PRIVACY["🔒 Metadata Safeguard"]
         Sanitizer["Output Sanitizer"]
         PII["PII Detector"]
         Guard["Data Guardrails"]
     end
 
-    subgraph TOOLS["🛠️ Preprocessing Tools"]
+    subgraph TOOLS["🛠️ Cleaning & Training Tools"]
         Impute["Missing Value\nHandler"]
         Encode["Feature\nEncoder"]
         Scale["Feature\nScaler"]
@@ -120,13 +120,24 @@ flowchart TB
 <tr>
 <td width="50%">
 
-### 🔐 Privacy Firewall
-- **Zero raw-data exposure** to the LLM
-- PII keyword detection on column names
-- Output sanitization guardrails
-- Only statistical metadata passes through
+### 🧹 Data Cleaning Pipeline
+- Smart missing value imputation (mean/median/mode)
+- Automatic feature encoding (label/one-hot/ordinal)
+- Feature scaling (standard/minmax/robust)
+- Handles messy, inconsistent raw datasets out of the box
 
 </td>
+<td width="50%">
+
+### 📈 Automated Model Training
+- End-to-end training and evaluation pipeline
+- Scikit-learn based model fitting and scoring
+- Zero manual hyperparameter tuning required
+- Benchmarked at 88.3% mean accuracy across 7 datasets
+
+</td>
+</tr>
+<tr>
 <td width="50%">
 
 ### 🤖 Agentic AI Controller
@@ -134,17 +145,6 @@ flowchart TB
 - Observe → Reason → Act autonomous loop
 - Dynamic tool selection & sequencing
 - Step-limit enforcement (max 15 actions)
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 📊 ML Preprocessing Pipeline
-- Smart missing value imputation (mean/median/mode)
-- Automatic feature encoding (label/one-hot/ordinal)
-- Feature scaling (standard/minmax/robust)
-- Automated model training & evaluation
 
 </td>
 <td width="50%">
@@ -161,6 +161,10 @@ flowchart TB
 
 <br/>
 
+> 🔒 **Note on privacy:** the agent reasons only over sanitized dataset metadata (column types, missing counts, PII flags) rather than raw data rows, as a lightweight safeguard during processing.
+
+<br/>
+
 ---
 
 <br/>
@@ -168,7 +172,7 @@ flowchart TB
 ## 📁 Project Structure
 
 ```
-aura-agentic-preprocessor/
+datapilot-ai/
 │
 ├── 🚀 api_server.py                        # FastAPI entry point & REST API
 ├── 📋 main.py                              # CLI entry point
@@ -185,10 +189,10 @@ aura-agentic-preprocessor/
 │       │   │   ├── graph.py                # LangGraph workflow definition
 │       │   │   ├── core.py                 # Observe-Reason-Act loop
 │       │   │   ├── langchain_tools.py      # LangChain tool wrappers
-│       │   │   ├── tools.py                # Preprocessing tool logic
-│       │   │   └── sanitizer.py            # 🔒 Privacy firewall
+│       │   │   ├── tools.py                # Cleaning/training tool logic
+│       │   │   └── sanitizer.py            # Metadata safeguard
 │       │   │
-│       │   ├── steps/                      # ML Preprocessing Modules
+│       │   ├── steps/                      # Data Cleaning & Training Modules
 │       │   │   ├── missing_values.py       # Imputation strategies
 │       │   │   ├── encoding.py             # Feature encoding
 │       │   │   ├── scaling.py              # Feature scaling
@@ -215,7 +219,7 @@ aura-agentic-preprocessor/
 │
 ├── 🧪 tests/
 │   ├── verify_e2e.py                       # End-to-end system test
-│   └── test_privacy.py                     # Privacy firewall tests
+│   └── test_privacy.py                     # Metadata safeguard tests
 │
 └── 📊 data/                                # Dataset storage (gitignored)
 ```
@@ -236,6 +240,13 @@ aura-agentic-preprocessor/
 | Node.js | `18+` |
 | pip | Latest |
 | Groq API Key | [Get one here →](https://console.groq.com/) |
+
+### 1️⃣ Clone the Repository
+
+```bash
+git clone https://github.com/pavan542935/DataPilot-AI.git
+cd DataPilot-AI
+```
 
 ### 2️⃣ Backend Setup
 
@@ -351,49 +362,10 @@ The LangGraph agent has access to three atomic tools:
 | Tool | Description | Parameters |
 |---|---|---|
 | `inspect_dataset_metadata` | Extracts column types, missing counts, basic statistics | `dataset_id` |
-| `execute_preprocessing_step` | Performs an atomic preprocessing action | `dataset_id`, `action`, `params` |
+| `execute_preprocessing_step` | Performs an atomic cleaning/training action | `dataset_id`, `action`, `params` |
 | `validate_dataset_state` | Checks if dataset is ML-ready | `dataset_id` |
 
 **Available Actions:** `impute` · `encode` · `scale` · `drop_col`
-
-<br/>
-
----
-
-<br/>
-
-## 🔒 Privacy Architecture
-
-```
-┌─────────────────────────────────────────────────┐
-│                  RAW DATASET                     │
-│    ┌──────────────────────────────────────┐      │
-│    │  Name  │  Age  │  Salary  │  Email   │      │
-│    │  John  │  34   │  50000   │  j@e.com │      │
-│    └──────────────────────────────────────┘      │
-└────────────────────┬────────────────────────────┘
-                     │
-          ╔══════════▼══════════╗
-          ║   PRIVACY FIREWALL  ║  ← PII Detection
-          ║   (sanitizer.py)    ║  ← Output Guardrails
-          ╚══════════╤══════════╝  ← Data Stripping
-                     │
-┌────────────────────▼────────────────────────────┐
-│              SANITIZED METADATA                  │
-│  {                                               │
-│    "columns": ["Name","Age","Salary","Email"],   │
-│    "types":   ["object","int64","int64","object"],│
-│    "missing": {"Age": 12, "Salary": 0},          │
-│    "stats":   {"Age": {"mean": 29.7, "std": 14}} │
-│    "pii_flags": ["Name", "Email"]  ⚠️            │
-│  }                                               │
-└────────────────────┬────────────────────────────┘
-                     │
-              ┌──────▼──────┐
-              │  🧠 LLM     │  ← Sees ONLY metadata
-              │  (Groq)     │  ← Never sees raw rows
-              └─────────────┘
-```
 
 <br/>
 
@@ -407,7 +379,7 @@ The LangGraph agent has access to three atomic tools:
 # End-to-end system verification
 python tests/verify_e2e.py
 
-# Privacy firewall unit tests
+# Metadata safeguard unit tests
 python tests/test_privacy.py
 
 # LLM integration tests
@@ -445,9 +417,9 @@ python test_pipeline_with_llm.py
 
 ## 🛤️ Roadmap
 
-- [x] Core agentic preprocessing pipeline
-- [x] Zero-trust privacy firewall
+- [x] Core agentic data cleaning & training pipeline
 - [x] LangGraph state-machine controller
+- [x] Metadata-only safeguard for the agent's reasoning
 - [x] FastAPI REST backend
 - [x] React interactive dashboard
 - [x] Groq LLM integration
@@ -506,7 +478,7 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 <br/>
 
-**Built with ❤️ by [SAI PAVAN]**
+**Built with ❤️ by [SAI PAVAN](https://github.com/pavan542935)**
 
 <br/>
 
